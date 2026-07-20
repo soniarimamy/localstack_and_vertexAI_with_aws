@@ -1,0 +1,31 @@
+id,text,sentiment
+1,"Ce service est vraiment excellent, je le recommande à tout le monde !",good
+2,"Livraison rapide et produit conforme à mes attentes, je suis ravi.",good
+3,"Une expérience client exceptionnelle, l'équipe est très réactive.",good
+4,"J'adore cette application, elle est simple et intuitive à utiliser.",good
+5,"Le support technique a résolu mon problème en quelques minutes, bravo !",good
+6,"Très bon rapport qualité-prix, je recommande vivement.",good
+7,"Interface agréable et fonctionnalités bien pensées, top !",good
+8,"Merci pour ce service impeccable, tout s'est bien passé.",good
+9,Je suis agréablement surpris par la qualité de la prestation.,good
+10,"Une équipe professionnelle et à l'écoute, cinq étoiles.",good
+11,Je suis très déçu par la qualité de ce produit.,bad
+12,"Le service client ne répond jamais, c'est inacceptable.",bad
+13,"Livraison en retard et colis endommagé, très mauvaise expérience.",bad
+14,"L'application plante constamment, impossible de l'utiliser.",bad
+15,"Je ne recommande absolument pas ce service, trop de bugs.",bad
+16,"Facturation incorrecte et aucun remboursement proposé, scandaleux.",bad
+17,Le produit ne correspond pas du tout à la description.,bad
+18,"Support technique injoignable, j'attends depuis une semaine.",bad
+19,Une expérience frustrante du début à la fin.,bad
+20,Qualité médiocre pour un prix beaucoup trop élevé.,bad
+21,La commande a été traitée dans les délais habituels.,neutral
+22,Le produit fonctionne comme indiqué dans la documentation.,neutral
+23,J'ai reçu ma facture ce matin par courrier électronique.,neutral
+24,Le service est disponible du lundi au vendredi de 9h à 18h.,neutral
+25,La mise à jour a été installée sans incident particulier.,neutral
+26,Le rendez-vous a été confirmé pour la semaine prochaine.,neutral
+27,Les tarifs sont identiques à ceux annoncés sur le site.,neutral
+28,Le colis a été livré à l'adresse indiquée lors de la commande.,neutral
+29,La procédure d'inscription comprend trois étapes simples.,neutral
+30,Le rapport mensuel sera envoyé comme d'habitude en fin de mois.,neutral

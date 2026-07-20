@@ -1,0 +1,22 @@
+services:
+  localstack:
+    image: localstack/localstack:3.4
+    ports:
+      - "4566:4566"
+    environment:
+      - SERVICES=s3
+      - DEFAULT_REGION=us-east-1
+    volumes:
+      - "./volume:/var/lib/localstack"
+
+  filestash:
+    image: machines/filestash
+    ports:
+      - "8334:8334"
+    volumes:
+      - "filestash_data:/app/data/state/"
+    depends_on:
+      - localstack
+
+volumes:
+  filestash_data:
